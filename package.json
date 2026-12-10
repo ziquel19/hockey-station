@@ -1,0 +1,13 @@
+{
+  "name": "hockey-station",
+  "version": "0.1.0",
+  "description": "Hockey analytics station - NHL data, video and own analysis in one desktop app",
+  "main": "main.js",
+  "author": "Emma Jöbstl",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}

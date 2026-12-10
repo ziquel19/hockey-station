@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'" />
+  <title>Hockey Station</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="logo">
+      <span class="logo-mark"></span>
+      <div>
+        <div class="logo-title">Hockey Station</div>
+        <div class="logo-sub">v0.1 · week 1</div>
+      </div>
+    </div>
+
+    <nav>
+      <button class="nav-item active" data-view="dashboard">Dashboard</button>
+      <button class="nav-item" data-view="games">Games</button>
+      <button class="nav-item" data-view="video">Video</button>
+      <button class="nav-item" data-view="tagging">Tagging</button>
+      <button class="nav-item" data-view="assistant">AI assistant</button>
+    </nav>
+
+    <div class="status" id="python-status">
+      <span class="dot"></span>
+      <span class="status-text">Python: checking…</span>
+    </div>
+  </aside>
+
+  <main>
+    <header>
+      <h1 id="view-title">Dashboard</h1>
+      <button id="ping-btn" class="btn">Test Python connection</button>
+    </header>
+
+    <section id="view-content" class="content"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
